@@ -13,7 +13,7 @@ source:
   sha256: 276e90b7bd7ff4b7bba1d67a2ad40eebf3015a8dbe1e2683fbcd21745545a676
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -29,7 +29,7 @@ requirements:
     - numpy
     - pyyaml
     - lume-base
-    - pytorch >=2.4
+    - pytorch >=2.4,<2.16
     - botorch >=0.15
 
 tests:
